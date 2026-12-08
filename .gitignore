@@ -1,6 +1,7 @@
 transformer/
-outsource-medjool/*.xlsx
-!outsource-medjool/output-template.xlsx
-outsource-medjool/*.exe
+linah-agro/
+outsource-medjool/**/*.xlsx
+!outsource-medjool/**/output-template.xlsx
+*.exe
 outsource-medjool/*.txt
 .vscode/

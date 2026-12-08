@@ -1,7 +1,5 @@
 package main
 
-//TODO - dont remove old output file unless sucsses
-
 import (
 	"bytes"
 	_ "embed"
@@ -9,6 +7,7 @@ import (
 	"fmt"
 	"log"
 	"os"
+	"path"
 	"path/filepath"
 	"regexp"
 	"strconv"
@@ -23,7 +22,7 @@ var out *excelize.File
 const outputFileName = "output.xlsx"
 
 var (
-	dateRE = regexp.MustCompile(`(\d{2})[-_](\d{2})(?:[-_](\d{2,4}))?`)
+	dateRE = regexp.MustCompile(`(\d{1,2})[-_](\d{1,2})(?:[-_](\d{2,4}))?`)
 	osRE   = regexp.MustCompile(`(?i)os\s*(\d{1,2})\b`)
 )
 
@@ -72,19 +71,27 @@ func run() error {
 		return err
 	}
 
-	entries, err := os.ReadDir("./")
+	InputDataDir, ok := os.LookupEnv("INPUT_DATA_DIR")
+	if !ok {
+		InputDataDir = "./"
+	}
+
+	entries, err := os.ReadDir(InputDataDir)
 	if err != nil {
 		return err
 	}
 
 	for _, e := range entries {
 		name := e.Name()
-		if strings.Contains(name, "Zone.Identifier") { //NOTE - ignore the shitty files Microslop creates
+		if e.IsDir() {
+			continue
+		}
+		if strings.Contains(name, "Zone.Identifier") { // NOTE - ignore the shitty files Microslop creates
 			continue
 		}
 
-		if strings.HasPrefix(name, "اوزان لينه للتنميه") {
-			if err := processFile(name); err != nil {
+		if isInputFile(name) {
+			if err := processFile(path.Join(InputDataDir, name)); err != nil {
 				return err
 			}
 		}
@@ -145,6 +152,7 @@ func processFile(path string) error {
 }
 
 func loadSuppliers() error {
+
 	rows, err := out.GetRows("اكواد الموردين")
 	if err != nil {
 		return err
@@ -178,6 +186,13 @@ func setSupplierCells(sheet, code string, row int) error {
 	return nil
 }
 
+func isInputFile(name string) bool {
+	if !strings.EqualFold(filepath.Ext(name), ".xlsx") {
+		return false
+	}
+	return dateRE.MatchString(name)
+}
+
 func ExtractDateFromFilename(filename string) (string, error) {
 	match := dateRE.FindStringSubmatch(filepath.Base(filename))
 	if match == nil {
@@ -192,14 +207,14 @@ func ExtractDateFromFilename(filename string) (string, error) {
 
 	switch len(year) {
 	case 0:
-		t, err = time.Parse("02-01", day+"-"+month)
+		t, err = time.Parse("2-1", day+"-"+month)
 		if err == nil {
 			t = t.AddDate(time.Now().Year()-t.Year(), 0, 0)
 		}
 	case 2:
-		t, err = time.Parse("02-01-06", day+"-"+month+"-"+year)
+		t, err = time.Parse("2-1-06", day+"-"+month+"-"+year)
 	case 4:
-		t, err = time.Parse("02-01-2006", day+"-"+month+"-"+year)
+		t, err = time.Parse("2-1-2006", day+"-"+month+"-"+year)
 	default:
 		return "", fmt.Errorf("unsupported year %q in filename: %s", year, filename)
 	}
@@ -304,12 +319,12 @@ func handelSheet(file *excelize.File, sheet, code string) error {
 			break
 		}
 
-		row[1] = strings.TrimSpace(row[1])
+		row[1] = strings.ReplaceAll(strings.TrimSpace(row[1]), " ", "")
 		if row[1] == "" {
 			row[1] = code
 		}
 
-		row[7] = strings.TrimSpace(row[7])
+		row[7] = strings.ReplaceAll(strings.TrimSpace(row[7]), " ", "")
 		if row[7] == "" {
 			row[7] = code
 		}
