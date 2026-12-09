@@ -8,6 +8,7 @@ Public GitHub Pages site for Linah Farms reports.
 
 - [Medjool Report — 2026](https://ahmedsat.github.io/linah-reports/2026/medjool-report/)
 - [Medjool Outsource Report — 2026](https://ahmedsat.github.io/linah-reports/2026/medjool-outsource-report/)
+- [Medjool Sizes Report — 2026](https://ahmedsat.github.io/linah-reports/2026/medjool-sizes-report/)
 
 ## Local preview
 
