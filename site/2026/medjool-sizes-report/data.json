@@ -1,10 +1,7 @@
 {
-  "lastUpdate": "Dec 08, 2026",
-  "reportDate": "2026-12-08",
-  "dates": [
-    "2026-12-07",
-    "2026-12-08"
-  ],
+  "lastUpdate": "Dec 09, 2026",
+  "reportDate": "2026-12-09",
+  "dates": ["2026-12-07", "2026-12-08", "2026-12-09"],
   "suppliers": {
     "os1": {
       "name": "وليد احمد علي محمود",
@@ -170,7 +167,7 @@
       "name": "شركة اطلس سيوة",
       "city": "سيوة",
       "size": "Super Jumbo",
-      "color": "Dark",
+      "color": "",
       "grade": "Grade 1",
       "qty": 0.2902
     },
@@ -180,7 +177,7 @@
       "name": "شركة اطلس سيوة",
       "city": "سيوة",
       "size": "Jumbo",
-      "color": "Dark",
+      "color": "",
       "grade": "Grade 1",
       "qty": 0.7526
     },
@@ -192,17 +189,7 @@
       "size": "Large",
       "color": "Dark",
       "grade": "Grade 1",
-      "qty": 1.3354
-    },
-    {
-      "d": "2026-12-07",
-      "code": "os21",
-      "name": "شركة اطلس سيوة",
-      "city": "سيوة",
-      "size": "Large",
-      "color": "Light",
-      "grade": "Grade 1",
-      "qty": 3.1639
+      "qty": 1.711
     },
     {
       "d": "2026-12-07",
@@ -212,7 +199,27 @@
       "size": "Medium",
       "color": "Dark",
       "grade": "Grade 1",
-      "qty": 2.4302
+      "qty": 2.9258
+    },
+    {
+      "d": "2026-12-07",
+      "code": "os21",
+      "name": "شركة اطلس سيوة",
+      "city": "سيوة",
+      "size": "Small",
+      "color": "Dark",
+      "grade": "Grade 1",
+      "qty": 3.5282
+    },
+    {
+      "d": "2026-12-07",
+      "code": "os21",
+      "name": "شركة اطلس سيوة",
+      "city": "سيوة",
+      "size": "Large",
+      "color": "Light",
+      "grade": "Grade 1",
+      "qty": 3.834
     },
     {
       "d": "2026-12-07",
@@ -229,20 +236,10 @@
       "code": "os21",
       "name": "شركة اطلس سيوة",
       "city": "سيوة",
-      "size": "Small",
-      "color": "Dark",
-      "grade": "Grade 1",
-      "qty": 1.8954
-    },
-    {
-      "d": "2026-12-07",
-      "code": "os21",
-      "name": "شركة اطلس سيوة",
-      "city": "سيوة",
       "size": "Under Size",
-      "color": "Unset Color",
+      "color": "",
       "grade": "Grade 1",
-      "qty": 1.7539
+      "qty": 2.2265
     },
     {
       "d": "2026-12-07",
@@ -250,9 +247,9 @@
       "name": "شركة اطلس سيوة",
       "city": "سيوة",
       "size": "Under Processing",
-      "color": "Unset Color",
+      "color": "",
       "grade": "Under Processing",
-      "qty": 0.077
+      "qty": 0.154
     },
     {
       "d": "2026-12-08",
@@ -260,9 +257,9 @@
       "name": "شركة اطلس سيوة",
       "city": "سيوة",
       "size": "Super Jumbo",
-      "color": "Dark",
+      "color": "",
       "grade": "Grade 1",
-      "qty": 0.1528
+      "qty": 0.15280000000000002
     },
     {
       "d": "2026-12-08",
@@ -270,7 +267,7 @@
       "name": "شركة اطلس سيوة",
       "city": "سيوة",
       "size": "Jumbo",
-      "color": "Dark",
+      "color": "",
       "grade": "Grade 1",
       "qty": 0.0995
     },
@@ -282,37 +279,7 @@
       "size": "Large",
       "color": "Dark",
       "grade": "Grade 1",
-      "qty": 0.8463
-    },
-    {
-      "d": "2026-12-08",
-      "code": "os21",
-      "name": "شركة اطلس سيوة",
-      "city": "سيوة",
-      "size": "Large",
-      "color": "Dark",
-      "grade": "Grade 2",
-      "qty": 0.532
-    },
-    {
-      "d": "2026-12-08",
-      "code": "os21",
-      "name": "شركة اطلس سيوة",
-      "city": "سيوة",
-      "size": "Large",
-      "color": "Light",
-      "grade": "Grade 1",
-      "qty": 4.0998
-    },
-    {
-      "d": "2026-12-08",
-      "code": "os21",
-      "name": "شركة اطلس سيوة",
-      "city": "سيوة",
-      "size": "Large",
-      "color": "Light",
-      "grade": "Grade 2",
-      "qty": 1.4448
+      "qty": 0.8462999999999999
     },
     {
       "d": "2026-12-08",
@@ -329,10 +296,70 @@
       "code": "os21",
       "name": "شركة اطلس سيوة",
       "city": "سيوة",
+      "size": "Small",
+      "color": "Dark",
+      "grade": "Grade 1",
+      "qty": 1.5797
+    },
+    {
+      "d": "2026-12-08",
+      "code": "os21",
+      "name": "شركة اطلس سيوة",
+      "city": "سيوة",
+      "size": "Super Jumbo",
+      "color": "",
+      "grade": "Grade 2",
+      "qty": 0.2521
+    },
+    {
+      "d": "2026-12-08",
+      "code": "os21",
+      "name": "شركة اطلس سيوة",
+      "city": "سيوة",
+      "size": "Jumbo",
+      "color": "",
+      "grade": "Grade 2",
+      "qty": 0.0787
+    },
+    {
+      "d": "2026-12-08",
+      "code": "os21",
+      "name": "شركة اطلس سيوة",
+      "city": "سيوة",
+      "size": "Large",
+      "color": "Dark",
+      "grade": "Grade 2",
+      "qty": 1.0246
+    },
+    {
+      "d": "2026-12-08",
+      "code": "os21",
+      "name": "شركة اطلس سيوة",
+      "city": "سيوة",
       "size": "Medium",
       "color": "Dark",
       "grade": "Grade 2",
-      "qty": 0.4831
+      "qty": 1.689
+    },
+    {
+      "d": "2026-12-08",
+      "code": "os21",
+      "name": "شركة اطلس سيوة",
+      "city": "سيوة",
+      "size": "Small",
+      "color": "Dark",
+      "grade": "Grade 2",
+      "qty": 1.0580999999999998
+    },
+    {
+      "d": "2026-12-08",
+      "code": "os21",
+      "name": "شركة اطلس سيوة",
+      "city": "سيوة",
+      "size": "Large",
+      "color": "Light",
+      "grade": "Grade 1",
+      "qty": 4.0998
     },
     {
       "d": "2026-12-08",
@@ -349,20 +376,30 @@
       "code": "os21",
       "name": "شركة اطلس سيوة",
       "city": "سيوة",
-      "size": "Small",
-      "color": "Dark",
-      "grade": "Grade 1",
-      "qty": 1.5797
+      "size": "Large",
+      "color": "Light",
+      "grade": "Grade 2",
+      "qty": 2.4141999999999997
     },
     {
       "d": "2026-12-08",
       "code": "os21",
       "name": "شركة اطلس سيوة",
       "city": "سيوة",
-      "size": "Small",
-      "color": "Dark",
+      "size": "Medium",
+      "color": "Light",
       "grade": "Grade 2",
-      "qty": 1.0581
+      "qty": 0.44160000000000005
+    },
+    {
+      "d": "2026-12-08",
+      "code": "os21",
+      "name": "شركة اطلس سيوة",
+      "city": "سيوة",
+      "size": "Unset Size",
+      "color": "",
+      "grade": "Unset Grade",
+      "qty": 0.016399999999999998
     },
     {
       "d": "2026-12-08",
@@ -370,9 +407,189 @@
       "name": "شركة اطلس سيوة",
       "city": "سيوة",
       "size": "Under Size",
-      "color": "Unset Color",
+      "color": "",
       "grade": "Grade 1",
       "qty": 1.3828
+    },
+    {
+      "d": "2026-12-08",
+      "code": "os21",
+      "name": "شركة اطلس سيوة",
+      "city": "سيوة",
+      "size": "Under Size",
+      "color": "",
+      "grade": "Grade 2",
+      "qty": 0.8315
+    },
+    {
+      "d": "2026-12-08",
+      "code": "os21",
+      "name": "شركة اطلس سيوة",
+      "city": "سيوة",
+      "size": "Under Processing",
+      "color": "",
+      "grade": "Under Processing",
+      "qty": 0.0658
+    },
+    {
+      "d": "2026-12-09",
+      "code": "os20",
+      "name": "شركة بالميرا",
+      "city": "سيوة",
+      "size": "Large",
+      "color": "Dark",
+      "grade": "Grade 2",
+      "qty": 2.1986999999999997
+    },
+    {
+      "d": "2026-12-09",
+      "code": "os20",
+      "name": "شركة بالميرا",
+      "city": "سيوة",
+      "size": "Medium",
+      "color": "Dark",
+      "grade": "Grade 2",
+      "qty": 1.5475
+    },
+    {
+      "d": "2026-12-09",
+      "code": "os20",
+      "name": "شركة بالميرا",
+      "city": "سيوة",
+      "size": "Small",
+      "color": "Dark",
+      "grade": "Grade 2",
+      "qty": 1.0734000000000001
+    },
+    {
+      "d": "2026-12-09",
+      "code": "os20",
+      "name": "شركة بالميرا",
+      "city": "سيوة",
+      "size": "Large",
+      "color": "Light",
+      "grade": "Grade 2",
+      "qty": 2.1514
+    },
+    {
+      "d": "2026-12-09",
+      "code": "os20",
+      "name": "شركة بالميرا",
+      "city": "سيوة",
+      "size": "Medium",
+      "color": "Light",
+      "grade": "Grade 2",
+      "qty": 0.7172999999999999
+    },
+    {
+      "d": "2026-12-09",
+      "code": "os20",
+      "name": "شركة بالميرا",
+      "city": "سيوة",
+      "size": "Super Jumbo",
+      "color": "",
+      "grade": "Grade 2",
+      "qty": 0.0156
+    },
+    {
+      "d": "2026-12-09",
+      "code": "os20",
+      "name": "شركة بالميرا",
+      "city": "سيوة",
+      "size": "Jumbo",
+      "color": "",
+      "grade": "Grade 2",
+      "qty": 1.0543
+    },
+    {
+      "d": "2026-12-09",
+      "code": "os20",
+      "name": "شركة بالميرا",
+      "city": "سيوة",
+      "size": "Under Size",
+      "color": "",
+      "grade": "Grade 2",
+      "qty": 0.3271
+    },
+    {
+      "d": "2026-12-09",
+      "code": "os20",
+      "name": "شركة بالميرا",
+      "city": "سيوة",
+      "size": "Under Processing",
+      "color": "",
+      "grade": "Under Processing",
+      "qty": 0.0106
+    },
+    {
+      "d": "2026-12-09",
+      "code": "os21",
+      "name": "شركة اطلس سيوة",
+      "city": "سيوة",
+      "size": "Large",
+      "color": "Dark",
+      "grade": "Grade 2",
+      "qty": 1.1818
+    },
+    {
+      "d": "2026-12-09",
+      "code": "os21",
+      "name": "شركة اطلس سيوة",
+      "city": "سيوة",
+      "size": "Medium",
+      "color": "Dark",
+      "grade": "Grade 2",
+      "qty": 0.9207000000000001
+    },
+    {
+      "d": "2026-12-09",
+      "code": "os21",
+      "name": "شركة اطلس سيوة",
+      "city": "سيوة",
+      "size": "Small",
+      "color": "Dark",
+      "grade": "Grade 2",
+      "qty": 1.3472
+    },
+    {
+      "d": "2026-12-09",
+      "code": "os21",
+      "name": "شركة اطلس سيوة",
+      "city": "سيوة",
+      "size": "Large",
+      "color": "Light",
+      "grade": "Grade 2",
+      "qty": 3.9138
+    },
+    {
+      "d": "2026-12-09",
+      "code": "os21",
+      "name": "شركة اطلس سيوة",
+      "city": "سيوة",
+      "size": "Medium",
+      "color": "Light",
+      "grade": "Grade 2",
+      "qty": 1.1707
+    },
+    {
+      "d": "2026-12-09",
+      "code": "os21",
+      "name": "شركة اطلس سيوة",
+      "city": "سيوة",
+      "size": "Jumbo",
+      "color": "",
+      "grade": "Grade 2",
+      "qty": 0.177
+    },
+    {
+      "d": "2026-12-09",
+      "code": "os21",
+      "name": "شركة اطلس سيوة",
+      "city": "سيوة",
+      "size": "Under Size",
+      "color": "",
+      "grade": "Grade 2",
+      "qty": 0.8875
     }
   ],
   "inputRows": [
@@ -381,6 +598,8 @@
       "code": "os21",
       "name": "شركة اطلس سيوة",
       "city": "سيوة",
+      "size": "",
+      "color": "",
       "grade": "Grade 1",
       "qty": 16.206
     },
@@ -389,6 +608,8 @@
       "code": "os21",
       "name": "شركة اطلس سيوة",
       "city": "سيوة",
+      "size": "",
+      "color": "",
       "grade": "Grade 1",
       "qty": 10.7448
     },
@@ -397,8 +618,30 @@
       "code": "os21",
       "name": "شركة اطلس سيوة",
       "city": "سيوة",
+      "size": "",
+      "color": "",
       "grade": "Grade 2",
       "qty": 7.8998
+    },
+    {
+      "d": "2026-12-09",
+      "code": "os20",
+      "name": "شركة بالميرا",
+      "city": "سيوة",
+      "size": "",
+      "color": "",
+      "grade": "Grade 2",
+      "qty": 8.821
+    },
+    {
+      "d": "2026-12-09",
+      "code": "os21",
+      "name": "شركة اطلس سيوة",
+      "city": "سيوة",
+      "size": "",
+      "color": "",
+      "grade": "Grade 2",
+      "qty": 9.4755
     }
   ]
 }
