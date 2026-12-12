@@ -83,7 +83,9 @@ func loadSuppliers() error {
 }
 
 func main() {
-	if err := run(); err != nil {
+	err := run()
+
+	if err != nil {
 		log.Print(err)
 		appendErrorLog(err)
 		os.Exit(1)
@@ -378,21 +380,19 @@ func handelSheet(file *excelize.File, sheet, code string) error {
 			row[7] = code
 		}
 
-		if row[1] != "" {
+		gq, err := strconv.ParseFloat(row[3], 64)
+		if err != nil {
+			return fmt.Errorf("quantity \"%s\", is not a number", row[3])
+		}
+
+		if row[1] != "" && gq != 0 {
 			if code != row[1] {
 				return fmt.Errorf("conflict codes `%s` and `%s`", code, row[1])
-			}
-			gq, err := strconv.ParseFloat(row[3], 64)
-			if err != nil {
-				return fmt.Errorf("quantity \"%s\", is not a number", row[3])
 			}
 
 			gradeText := strings.Join(strings.Fields(row[6]), " ")
 			if gradeText == "" {
-				if gq != 0 {
-					return fmt.Errorf("missing grade for date %s code %s quantity %q", date, code, row[6])
-				}
-				continue
+				return fmt.Errorf("missing grade for date %s code %s quantity %q", date, code, row[6])
 			}
 
 			grade := unsetGrade
@@ -431,22 +431,19 @@ func handelSheet(file *excelize.File, sheet, code string) error {
 
 		}
 
-		if row[7] != "" {
+		q, err := strconv.ParseFloat(row[9], 64)
+		if err != nil {
+			return fmt.Errorf("quantity \"%s\", is not a number", row[9])
+		}
+
+		if row[7] != "" && q != 0 {
 			if code != row[7] {
 				return fmt.Errorf("conflict codes `%s` and `%s`", code, row[7])
 			}
 
-			q, err := strconv.ParseFloat(row[9], 64)
-			if err != nil {
-				return fmt.Errorf("quantity \"%s\", is not a number", row[9])
-			}
-
 			Text := strings.Join(strings.Fields(row[12]), " ")
 			if Text == "" {
-				if q != 0 {
-					return fmt.Errorf("missing grade for date %s code %s quantity %q", date, code, row[12])
-				}
-				continue
+				return fmt.Errorf("missing grade for date %s code %s quantity %q", date, code, row[12])
 			}
 
 			switch strings.TrimSpace(Text) {
@@ -490,6 +487,10 @@ func handelSheet(file *excelize.File, sheet, code string) error {
 				sizesGradesNone[underProcessing][unsetSize] += q
 			case "هالك":
 				sizesGradesNone[unsetGrade][unsetSize] += q
+			case "J.B":
+				sizesGradesNone[grade2][Jumbo] += q
+			case "S.J.B":
+				sizesGradesNone[grade2][SuperJumbo] += q
 
 			default:
 				return fmt.Errorf("unknown sized grade %s", Text)
